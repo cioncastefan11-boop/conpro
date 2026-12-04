@@ -1,0 +1,8 @@
+# Preview-urile de pull request publică HTML-ul din netlify-site/,
+# ca / și /bim să fie paginile modificate.
+# Producția rămâne cu directorul setat în interfața Netlify.
+[context.deploy-preview]
+  publish = "netlify-site"
+
+[context.branch-deploy]
+  publish = "netlify-site"
