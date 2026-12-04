@@ -959,6 +959,13 @@
     .app-wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: center; }
     .app-shot { width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 24px 60px rgba(15,23,42,0.18); border: 1px solid var(--border); }
     .note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+    .article-links { margin-top: 28px; }
+    .article-links h3 { font-size: 18px; margin-bottom: 12px; }
+    .article-links ul { list-style: none; display: grid; gap: 10px; }
+    .article-links li { font-size: 15px; line-height: 1.45; padding-left: 16px; position: relative; }
+    .article-links li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+    .article-links a { color: var(--accent); font-weight: 700; }
+    .article-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
     .pilot { background: var(--accent); }
     .pilot h2, .pilot h3 { color: var(--primary); }
@@ -1058,11 +1065,11 @@
         <a aria-current='page' class='is-current' href='/bim'>BIM</a>
         <a href="/#proces">Proces</a>
         <a href="/#contact">Contact</a>
-        <a href="https://bim.conpro.ro" class="nav-app">Conpro BIM</a>
+        <a href="https://bim.conpro.ro/" class="nav-app">Conpro BIM</a>
         <a href="tel:+40745667495" class="phone">0745 667 495</a>
         <a href="/#contact" class="btn btn-dark">Solicita oferta</a>
       </nav>
-      <a href="https://bim.conpro.ro" class="nav-app-mobil">Conpro BIM</a>
+      <a href="https://bim.conpro.ro/" class="nav-app-mobil">Conpro BIM</a>
     </div>
   </header>
 
@@ -1334,7 +1341,15 @@
           <h2>Totul se vede într-o singură aplicație</h2>
           <p>Planul de livrare, documentele cu revizii și stări, procesele verbale, materialele și echipamentele lucrării. Vedeți oricând ce s-a livrat, ce s-a acceptat și ce a depășit termenul.</p>
           <p class="note">Captura arată un proiect de exemplu. Aplicația e în dezvoltare și o folosim pe lucrările noastre.</p>
-          <p style="margin-top:22px"><a href="https://bim.conpro.ro" class="btn btn-dark">Vezi aplicația Conpro BIM</a></p>
+          <p style="margin-top:22px"><a href="https://bim.conpro.ro/" class="btn btn-dark">Vezi aplicația Conpro BIM</a></p>
+          <div class="article-links">
+            <h3>Din articolele noastre</h3>
+            <ul>
+              <li><a href="https://bim.conpro.ro/articole/receptia-la-terminarea-lucrarilor/">Recepția la terminarea lucrărilor: ce documente cere comisia</a></li>
+              <li><a href="https://bim.conpro.ro/articole/cartea-tehnica-electronica/">Cartea tehnică electronică: ce se predă la recepție</a></li>
+              <li><a href="https://bim.conpro.ro/articole/">Toate articolele și modelele gratuite</a></li>
+            </ul>
+          </div>
         </div>
         <img class="app-shot" src="/img/aplicatie-plan-livrare.jpg" width="1400" height="1095" loading="eager" alt="Planul de livrare al unei lucrări de exemplu: livrabile acceptate, transmise și neîncepute, cu formatul, termenul și responsabilul fiecăruia">
       </div>
